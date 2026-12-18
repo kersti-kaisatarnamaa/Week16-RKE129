@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kersti-Kaisa Tarnamaa — CV</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div class="brand">
+        <span class="badge">KKT</span>
+        <span class="greeting">Tere tulemast mu CV Lehele</span>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#experience">Töökogemus</a>
+        <a href="#competencies">Oskused</a>
+        <a href="#contact" class="nav-btn">Kontaktinfo</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">CURRICULUM VITAE</p>
+          <h1 id="Nimi"><%= Nimi %></h1> 
+          <p id="Vanus"><%= Vanus %></p>
+          <p class="subtitle">Kliendi Haldur</p>
+          <p class="lead">
+            Ma teen koostööd meie klientidega, et kindlustada kõigi osapoolte jätkuvat kasvu
+          </p>
+        </div>
+
+        <div
+          class="hero-media carousel"
+          role="region"
+          aria-roledescription="carousel"
+          aria-label="Portreefotod"
+          tabindex="0"
+        >
+          <div class="carousel-track">
+            <img src="/images/Portree.jpg" alt="Kersti-Kaisa Tarnamaa portrait 1" class="carousel-slide" />
+            <img src="/images/Portree2.jpg" alt="Kersti-Kaisa Tarnamaa portrait 2" class="carousel-slide" />
+          </div>
+
+          <button type="button" class="carousel-btn prev" aria-label="Eelmine foto">
+            &#8249;
+          </button>
+          <button type="button" class="carousel-btn next" aria-label="Järgmine foto">
+            &#8250;
+          </button>
+
+          <div class="carousel-dots" aria-label="Vali foto"></div>
+        </div>
+      </section>
+
+      <section class="content-grid">
+        <div id="experience" class="experience">
+          <p class="section-index">01 / Töö Kogemus</p>
+          <h2>Töökogemus</h2>
+
+          <article class="role">
+            <div class="role-header">
+              <div>
+                <h3>Account Manager Private Banking</h3>
+                <p class="company">Swedbank</p>
+              </div>
+              <span class="dates">2019-Present</span>
+            </div>
+            <p class="role-desc">
+              Tegelen panga suhete hoidmise ja arendamisega olemasolevate eraklientidega,
+              aidates neil hallata oma pensioneid, säästeid ning investeeringuid.
+            </p>
+          </article>
+        </div>
+
+        <aside class="sidebar">
+          <section id="competencies" class="sidebar-block">
+            <p class="section-index">02 / Oskused</p>
+            <h2>Oskused</h2>
+
+            <div class="skill">
+              <h3>Klienditeenindus</h3>
+              <p>Heade suhete hoidmine on kunstivorm</p>
+            </div>
+
+            <div class="skill">
+              <h3>Raha haldus</h3>
+              <p>Investeerimine on riskantne ilma minuta</p>
+            </div>
+
+            <div class="skill">
+              <h3>Lahenduste leidmine</h3>
+              <p>Kui on tegemist finantsilise murega, aitan muuta võimatu võimalikuks.</p>
+            </div>
+          </section>
+
+          <section id="contact" class="sidebar-block contact-block">
+            <p class="section-index">03 / Kontakt</p>
+            <h2>Võta Ühendust</h2>
+
+            <dl class="contact-list">
+              <div class="contact-row">
+                <dt>Email</dt>
+                <dd>
+                  <a id="Email">
+                    <%= Email %>
+                  </a>
+                </dd>
+              </div>
+              <div class="contact-row">
+                <dt>LinkedIn</dt>
+                <dd>
+                  <a id="Linkedin"><%= Linkedin %>
+                  </a>
+                </dd>
+              </div>
+            </dl>
+          </section>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Kersti-Kaisa / CV</p>
+    </footer>
+  </div>
+
+  <script src="js/carousel.js"></script>
+</body>
+</html>

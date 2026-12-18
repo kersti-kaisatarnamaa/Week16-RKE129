@@ -1,0 +1,23 @@
+{
+  "name": "week16-rke129",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kersti-kaisatarnamaa/Week16-RKE129.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kersti-kaisatarnamaa/Week16-RKE129/issues"
+  },
+  "homepage": "https://github.com/kersti-kaisatarnamaa/Week16-RKE129#readme",
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "express": "^5.3.0"
+  }
+}
